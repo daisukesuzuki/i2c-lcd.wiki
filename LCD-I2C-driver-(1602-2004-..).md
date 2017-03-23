@@ -1,4 +1,4 @@
-# LCD I2C driver (1602/2004/..)
+# i2c-lcd - LCD I2C driver (1602/2004/..)
 
 This is a Ruby driver for the 2004A/1602 LCD display with I2C adapter
 (tested with PCF8574T),
